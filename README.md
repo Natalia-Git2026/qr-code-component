@@ -52,7 +52,7 @@ In future projects, I want to improve my knowledge of:
 ## 👩‍💻 Author
 
 - GitHub: https://github.com/Natalia-Git2026
-- Frontend Mentor: https://www.frontendmentor.io/profile/SEU-USUARIO
+- Frontend Mentor: https://www.frontendmentor.io/profile/@Natalia-Git2026
 
 
 
